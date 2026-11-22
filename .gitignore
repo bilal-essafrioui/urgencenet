@@ -1,0 +1,8 @@
+cd D:\Documents\Projects\urgencenet
+@"
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+data/urgences_history.jsonl
+.env
+"@ | Set-Content -Path .gitignore -Encoding ascii
